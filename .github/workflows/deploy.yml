@@ -43,6 +43,7 @@ jobs:
           docker compose up -d
           docker compose restart web prometheus grafana
           docker compose ps
+          docker image prune -f
 
           # notify the alerts chat that the new image is live
           set -a; . ./.env; set +a
